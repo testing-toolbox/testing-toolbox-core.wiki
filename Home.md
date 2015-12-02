@@ -17,6 +17,6 @@ You may obtain a copy of the License at [http://www.apache.org/licenses/LICENSE-
 
 # See also
 
-* [Testing Toolbox download page](http://testing-toolbox.github.io/testing-toolbox-core
+* [Testing Toolbox download page](http://testing-toolbox.github.io/testing-toolbox-core)
 * [Getting started](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started)
 * [Contributions](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Contributions)
