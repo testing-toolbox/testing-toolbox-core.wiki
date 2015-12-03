@@ -7,7 +7,7 @@
 
 # Overview
 
-Testing Toolbox is a toolbox for testing Spring project which use a database.
+A testing toolbox for Spring or CDI application using a datasource.
 
 # License
 
