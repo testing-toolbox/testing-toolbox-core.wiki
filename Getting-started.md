@@ -10,6 +10,7 @@
     + [Deleting data from flat XML dataset](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#deleting-data-from-flat-xml-dataset)
     + [Inserting data from replacement XML dataset](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#inserting-data-from-replacement-xml-dataset)
     + [Asserting that a row exists on database](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#asserting-that-a-row-exists-on-database)
+
 # Installation with maven
 
 ## Maven repository
