@@ -5,7 +5,11 @@
     + [Maven repository](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#maven-repository)
     + [Maven dependency](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#maven-dependency)
 * [How to use](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#how-to-use)
-
+    + [Injecting datasource in your test]()
+    + [Inserting data from flat XML dataset]()
+    + [Deleting data from flat XML dataset]()
+    + [Inserting data from replacement XML dataset]()
+    + [Asserting that a row exists on database]()
 # Installation with maven
 
 ## Maven repository
@@ -33,7 +37,7 @@
 
 # How to use
 
-## Injecting datasource in your test as a bean Singleton
+## Injecting datasource in your test
 
 You must inject a `javax.sql.DataSource` in your test. You can use any IoC framework which is CDI compliant to do it (Spring with the `SpringJUnit4ClassRunner` for example, or weld, hk2, guice, etc).
 
@@ -67,7 +71,27 @@ public void init() throws Exception {
 }
 ```
 
-## Aserting that a row exists on database
+## Inserting data from replacement XML dataset
+
+```java
+private final String SCHEMA = "public";
+private final String INSERT_DATA = getTestDataDir() + "insert_data_ds.xml";
+
+/**
+ * Inserting data from replacement XML dataset
+ */
+@Before
+public void init() throws Exception {
+
+    // List of replacements
+    Map<String, String> replacements = new HashMap<String, String>();
+    replacements.put("${name}", "rabbit");
+    replacements.put("${surname}", "rogger");
+    execReplacementDataSetFromFile(INSERT_DATA, replacements, SCHEMA, DatabaseOperation.CLEAN_INSERT);
+}
+```
+
+## Asserting that a row exists on database
 
 ```java
 private final String SCHEMA = "public";
