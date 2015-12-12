@@ -33,6 +33,10 @@
 
 # How to use
 
+## Injecting datasource in your test as a bean Singleton
+
+You can use any IoC framework which is CDI compliant to do it (Spring with the `SpringJUnit4ClassRunner` for example, or weld, hk2, guice, etc).
+
 ## Inserting datas from flat XML dataset
 
 ```java
