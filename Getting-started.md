@@ -32,3 +32,14 @@
 ```
 
 # How to use
+
+## Inserting datas from XML dataset
+
+```java
+private final String INSERT_DATA = getTestDataDir() + "insert_data_ds.xml";
+
+@Before
+public void init() throws Exception {
+    execFlatXmlDataSetFromFile(INSERT_DATA, SCHEMA, DatabaseOperation.CLEAN_INSERT);
+}
+```
