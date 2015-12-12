@@ -37,9 +37,10 @@
 
 You must inject a `javax.sql.DataSource` in your test. You can use any IoC framework which is CDI compliant to do it (Spring with the `SpringJUnit4ClassRunner` for example, or weld, hk2, guice, etc).
 
-## Inserting datas from flat XML dataset
+## Inserting data from flat XML dataset
 
 ```java
+private final String SCHEMA = "public";
 private final String INSERT_DATA = getTestDataDir() + "insert_data_ds.xml";
 
 /**
@@ -54,6 +55,7 @@ public void init() throws Exception {
 ## Deleting data from flat XML dataset
 
 ```java
+private final String SCHEMA = "public";
 private final String DELETE_DATA = getTestDataDir() + "delete_data_ds.xml";
 
 /**
@@ -62,5 +64,25 @@ private final String DELETE_DATA = getTestDataDir() + "delete_data_ds.xml";
 @Before
 public void init() throws Exception {
     execFlatXmlDataSetFromFile(DELETE_DATA, SCHEMA, DatabaseOperation.DELETE_ALL);
+}
+```
+
+## Aserting that a row exists on database
+
+```java
+private final String SCHEMA = "public";
+
+/**
+ * Asserting adding data.
+ */
+@Test
+public final void testCreateNominal() {
+    service.create(member);
+
+    String tableName = SCHEMA + ".USER_ACCOUNT";
+    ExpectedLineDataSet lineExpected = new ExpectedLineDataSet(tableName);
+    lineExpected.addAttribute("name", "rabbit");
+    lineExpected.addAttribute("surname", "rogger");
+    assertContainDataSet(SCHEMA, tableName, lineExpected);
 }
 ```
