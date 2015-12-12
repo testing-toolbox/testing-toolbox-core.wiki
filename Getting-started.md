@@ -33,13 +33,30 @@
 
 # How to use
 
-## Inserting datas from XML dataset
+## Inserting datas from flat XML dataset
 
 ```java
 private final String INSERT_DATA = getTestDataDir() + "insert_data_ds.xml";
 
+/**
+ * Inserting data from flat XML dataset
+ */
 @Before
 public void init() throws Exception {
     execFlatXmlDataSetFromFile(INSERT_DATA, SCHEMA, DatabaseOperation.CLEAN_INSERT);
+}
+```
+
+## Deleting data from flat XML dataset
+
+```java
+private final String DELETE_DATA = getTestDataDir() + "delete_data_ds.xml";
+
+/**
+ * Deleting data from flat XML dataset
+ */
+@Before
+public void init() throws Exception {
+    execFlatXmlDataSetFromFile(DELETE_DATA, SCHEMA, DatabaseOperation.DELETE_ALL);
 }
 ```
