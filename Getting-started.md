@@ -5,11 +5,11 @@
     + [Maven repository](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#maven-repository)
     + [Maven dependency](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#maven-dependency)
 * [How to use](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#how-to-use)
-    + [Injecting datasource in your test]()
-    + [Inserting data from flat XML dataset]()
-    + [Deleting data from flat XML dataset]()
-    + [Inserting data from replacement XML dataset]()
-    + [Asserting that a row exists on database]()
+    + [Injecting datasource in your test](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#injecting-datasource-in-your-test)
+    + [Inserting data from flat XML dataset](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#inserting-data-from-flat-xml-dataset)
+    + [Deleting data from flat XML dataset](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#deleting-data-from-flat-xml-dataset)
+    + [Inserting data from replacement XML dataset](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#inserting-data-from-replacement-xml-dataset)
+    + [Asserting that a row exists on database](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#asserting-that-a-row-exists-on-database)
 # Installation with maven
 
 ## Maven repository
@@ -90,6 +90,8 @@ public void init() throws Exception {
     execReplacementDataSetFromFile(INSERT_DATA, replacements, SCHEMA, DatabaseOperation.CLEAN_INSERT);
 }
 ```
+
+Note: by default `${null}` and `${NULL}` are auto replace by a null value.
 
 ## Asserting that a row exists on database
 
