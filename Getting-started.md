@@ -109,8 +109,8 @@ public final void testCreateNominal() {
 
     String tableName = SCHEMA + ".USER_ACCOUNT";
     ExpectedLineDataSet lineExpected = ExpectedLineDataSet.newInstance(tableName)
-    .add("name", "rabbit");
-    .add("surname", "rogger");
+        .add("name", "rabbit");
+        .add("surname", "rogger");
 
     assertContainDataSet(SCHEMA, tableName, lineExpected);
 }
