@@ -107,9 +107,10 @@ public final void testCreateNominal() {
     service.create(member);
 
     String tableName = SCHEMA + ".USER_ACCOUNT";
-    ExpectedLineDataSet lineExpected = new ExpectedLineDataSet(tableName);
-    lineExpected.addAttribute("name", "rabbit");
-    lineExpected.addAttribute("surname", "rogger");
+    ExpectedLineDataSet lineExpected = ExpectedLineDataSet.newInstance(tableName)
+    .add("name", "rabbit");
+    .add("surname", "rogger");
+
     assertContainDataSet(SCHEMA, tableName, lineExpected);
 }
 ```
