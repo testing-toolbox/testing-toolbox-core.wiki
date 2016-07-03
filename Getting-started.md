@@ -85,9 +85,10 @@ private final String INSERT_DATA = getTestDataDir() + "insert_data_ds.xml";
 public void init() throws Exception {
 
     // List of replacements
-    Map<String, String> replacements = new HashMap<String, String>();
-    replacements.put("${name}", "rabbit");
-    replacements.put("${surname}", "rogger");
+    Replacements replacements = Replacements.newInstance()
+        .add("${name}", "rabbit")
+        .add("${surname}", "rogger");
+
     execReplacementDataSetFromFile(INSERT_DATA, replacements, SCHEMA, DatabaseOperation.CLEAN_INSERT);
 }
 ```
