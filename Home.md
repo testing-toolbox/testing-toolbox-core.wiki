@@ -7,7 +7,7 @@
 
 # Overview
 
-A testing toolbox for Spring or CDI or javax.inject application using a JDBC compliant database.
+A testing toolbox for Spring or CDI or `javax.inject` application using a JDBC compliant database.
 
 # License
 
