@@ -144,3 +144,7 @@ Notes:
 If you want to assert that this line doen't exists in the database, you can use `assertNotContainDataSet` instead of `assertContainDataSet`.
 
 If you want the assert the exact number of occurrences of your `ExpectedLineDataSet`, you can use `assertOccrurrenceDataSet` instead.
+
+## Executing an SQL insert/update/delete query
+
+You can use the `void execDb(String schema, String query)` to do that.
