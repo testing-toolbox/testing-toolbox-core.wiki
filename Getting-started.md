@@ -107,11 +107,11 @@ The xml dataset which correspond:
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>  
 <dataset>  
-    <MY_TABLE COLUMN_NAME="${name}" COLUMN_SURNAME="${surname}" /> 
+    <MY_TABLE COLUMN_NAME="${name}" COLUMN_SURNAME="${surname}" COLUMN_AGE="${null}" /> 
 </dataset>
 ```
 
-Note: by default `${null}` and `${NULL}` are auto replace by a null value.
+Note: by default `${null}` and `${NULL}` are auto replaced by a null value.
 
 ## Asserting that a row exists on database
 
