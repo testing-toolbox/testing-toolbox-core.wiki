@@ -2,10 +2,10 @@
 
 * [Table of content](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#table-of-content)
 * [Installation with maven](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#installation-with-maven)
-    + [Initializing your tests classes](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#initializing-your-tests-classes)
     + [Maven repository](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#maven-repository)
     + [Maven dependency](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#maven-dependency)
 * [How to use](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#how-to-use)
+    + [Initializing your tests classes](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#initializing-your-tests-classes)
     + [Injecting datasource in your test](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#injecting-datasource-in-your-test)
     + [Inserting data from flat XML dataset](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#inserting-data-from-flat-xml-dataset)
     + [Deleting data from flat XML dataset](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#deleting-data-from-flat-xml-dataset)
