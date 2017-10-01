@@ -2,6 +2,7 @@
 
 * [Table of content](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#table-of-content)
 * [Installation with maven](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#installation-with-maven)
+    + [d](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#initializing-your-tests-classes)
     + [Maven repository](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#maven-repository)
     + [Maven dependency](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#maven-dependency)
 * [How to use](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#how-to-use)
