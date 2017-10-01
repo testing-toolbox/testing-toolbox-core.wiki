@@ -39,6 +39,12 @@
 
 # How to use
 
+## Init
+
+Your tests classes must extends the abstract `DatabaseTest` to use the dataset features below.
+
+If you don't use PostgreSQL as database you must set the `dataTypeFactory` in your subclase which the factory that correponds to your database.
+
 ## Injecting datasource in your test
 
 You must inject a `javax.sql.DataSource` in your test. You can use any IoC framework which is `javax.inject` compliant to do it (Spring with the `SpringJUnit4ClassRunner` for example, or weld, hk2, guice, etc).
