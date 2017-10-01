@@ -66,6 +66,8 @@ The xml dataset which correspond:
 </dataset>
 ```
 
+Note : You can use `execFlatXmlDataSetFromString` instead of `execFlatXmlDataSetFromFile` if you want to use an embeded String dataset instead of a XML file.
+
 ## Deleting data from flat XML dataset
 
 ```java
@@ -111,7 +113,11 @@ The xml dataset which correspond:
 </dataset>
 ```
 
-Note: by default `${null}` and `${NULL}` are auto replaced by a null value.
+Notes: 
+
+By default `${null}` and `${NULL}` are auto replaced by a null value.
+
+You can use `execReplacementDataSetFromString` instead of `execReplacementDataSetFromFile` if you want to use an embeded String dataset instead of a XML file.
 
 ## Asserting that a row exists on database
 
@@ -133,6 +139,8 @@ public final void testCreateNominal() {
     assertContainDataSet(SCHEMA, tableName, lineExpected);
 }
 ```
-Note: if you want to assert that this line doen't exists in the database, you can use `assertNotContainDataSet` instead of `assertContainDataSet`.
+Notes: 
+
+If you want to assert that this line doen't exists in the database, you can use `assertNotContainDataSet` instead of `assertContainDataSet`.
 
 If you want the assert the exact number of occurrences of your `ExpectedLineDataSet`, you can use `assertOccrurrenceDataSet` instead.
