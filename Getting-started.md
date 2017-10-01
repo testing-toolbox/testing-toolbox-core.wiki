@@ -39,7 +39,7 @@
 
 # How to use
 
-## Init
+## Initializing your tests classes
 
 Your tests classes must extends the abstract `DatabaseTest` to use the dataset features below.
 
