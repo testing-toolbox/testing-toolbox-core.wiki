@@ -44,7 +44,7 @@
 
 Your tests classes must extends the abstract `DatabaseTest` to use the dataset features below.
 
-If you don't use PostgreSQL as database you must set the `dataTypeFactory` in your subclase which the factory that correponds to your database.
+If you don't use PostgreSQL as database you must set the `dataTypeFactory` in your subclase with the factory that corresponds to your database.
 
 ## Injecting datasource in your test
 
