@@ -133,3 +133,6 @@ public final void testCreateNominal() {
     assertContainDataSet(SCHEMA, tableName, lineExpected);
 }
 ```
+Note: if you want to assert that this line doen't exists in the database, you can use `assertNotContainDataSet` instead of `assertContainDataSet`.
+
+If you want the assert the exact number of occurrences of your `ExpectedLineDataSet`, you can use `assertOccrurrenceDataSet` instead.
