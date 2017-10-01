@@ -10,7 +10,7 @@
     + [Deleting data from flat XML dataset](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#deleting-data-from-flat-xml-dataset)
     + [Inserting data from replacement XML dataset](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#inserting-data-from-replacement-xml-dataset)
     + [Asserting that a row exists on database](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#asserting-that-a-row-exists-on-database)
-    + [Executing an SQL insert/update/delete query](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#executing-an-sql-insertupdatedelete-query)
+    + [Executing SQL insert/update/delete queries](https://github.com/testing-toolbox/testing-toolbox-core/wiki/Getting-started#executing-sql-insertupdatedelete-queries)
 
 # Installation with maven
 
@@ -146,6 +146,6 @@ If you want to assert that this line doen't exists in the database, you can use 
 
 If you want the assert the exact number of occurrences of your `ExpectedLineDataSet`, you can use `assertOccrurrenceDataSet` instead.
 
-## Executing an SQL insert/update/delete query
+## Executing SQL insert/update/delete queries
 
 You can use the `void execDb(String schema, String query)` to do that.
