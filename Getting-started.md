@@ -57,6 +57,15 @@ public void init() throws Exception {
 }
 ```
 
+The xml dataset which correspond:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>  
+<dataset>  
+    <MY_TABLE COLUMN_NAME="Rabbit" COLUMN_SURNAME="Roger" /> 
+</dataset>
+```
+
 ## Deleting data from flat XML dataset
 
 ```java
@@ -91,6 +100,15 @@ public void init() throws Exception {
 
     execReplacementDataSetFromFile(INSERT_DATA, replacements, SCHEMA, DatabaseOperation.CLEAN_INSERT);
 }
+```
+
+The xml dataset which correspond:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>  
+<dataset>  
+    <MY_TABLE COLUMN_NAME="${name}" COLUMN_SURNAME="${surname}" /> 
+</dataset>
 ```
 
 Note: by default `${null}` and `${NULL}` are auto replace by a null value.
